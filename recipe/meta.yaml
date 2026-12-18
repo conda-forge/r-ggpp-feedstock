@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 12d205b9c7a2838b590a3c1907f7de88d1da3024eaa9601aea22875369da93ee
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
